@@ -27,6 +27,7 @@ app_license = "mit"
 # include js, css files in header of desk.html
 # app_include_css = "/assets/custommart/css/custommart.css"
 # app_include_js = "/assets/custommart/js/custommart.js"
+# app_include_js = "/custommart/public/js/test.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/custommart/css/custommart.css"
@@ -47,6 +48,12 @@ app_license = "mit"
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
+doctype_js = {
+    "Sales Order": "cartoonmart/customization/sales_order/test.js",
+    # "ToDo" : "public/js/todo_list.js",
+    # "Purchase Order" : "cartoonmart/customization/doctype_dd/purchase_list.js"
+}
+
 
 # Svg Icons
 # ------------------
